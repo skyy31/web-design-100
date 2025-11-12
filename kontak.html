@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restoran Nusantara - Kontak & Reservasi</title>
+  <meta name="description" content="Hubungi Restoran Nusantara, lihat peta lokasi, dan reservasi meja secara online." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Restoran Nusantara</h1>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <a href="index.html" class="nav-logo">Beranda</a>
+        <a href="menu.html">Menu</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="contact-section">
+      <h2>Kontak & Reservasi</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Alamat & Kontak</h3>
+          <p>📍 Jl. Merdeka No. 123, Manado</p>
+          <p>📞 (0431) 123456</p>
+          <p>📧 info@restorannusantara.id</p>
+
+          <h4>Jam Buka</h4>
+          <p>Sel – Ming: 10:00 – 22:00</p>
+
+          <a class="btn" href="https://wa.me/6281234567890" target="_blank">Reservasi via WhatsApp</a>
+        </div>
+
+        <div class="map-and-form">
+          <div class="map-wrap">
+            <iframe title="Peta Lokasi Restoran Nusantara"
+              src="https://www.google.com/maps?q=Jl+Merdeka+No+123+Manado&output=embed"
+              loading="lazy"></iframe>
+          </div>
+
+          <form id="reservationForm" class="reserve-form" action="#" novalidate>
+            <h4>Form Reservasi</h4>
+            <label>
+              Nama
+              <input type="text" id="r-name" required placeholder="Nama lengkap" />
+            </label>
+
+            <label>
+              No. HP (WhatsApp)
+              <input type="tel" id="r-phone" required placeholder="+628xxxxxxxxxx" />
+            </label>
+
+            <label>
+              Jumlah Orang
+              <input type="number" id="r-people" required min="1" value="2" />
+            </label>
+
+            <label>
+              Tanggal
+              <input type="date" id="r-date" required />
+            </label>
+
+            <label>
+              Waktu
+              <input type="time" id="r-time" required />
+            </label>
+
+            <label>
+              Catatan (opsional)
+              <textarea id="r-note" rows="2" placeholder="Permintaan khusus, alergi, dsb."></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Kirim Reservasi</button>
+              <button type="reset" class="btn">Reset</button>
+            </div>
+
+            <div id="resMessage" class="res-message" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Restoran Nusantara</h4>
+        <p>Jl. Merdeka No. 123, Manado</p>
+      </div>
+      <div>
+        <h4>Hubungi Kami</h4>
+        <p>Tel: (0431) 123456</p>
+        <p>Email: info@restorannusantara.id</p>
+      </div>
+    </div>
+    <div class="copyright">Restoran Nusantara</div>
+  </footer>
+
+  <a class="whatsapp-fab" id="whatsappFab4" href="https://wa.me/6282393560238" target="_blank" aria-label="Chat via WhatsApp">
+    <span>Chat WA</span>
+    <svg viewBox="0 0 24 24" class="wa-icon" aria-hidden="true"><path fill="currentColor" d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .2 5.2.2 11.8c0 2 .5 3.9 1.5 5.6L0 24l6.9-1.8c1.6 1 3.5 1.6 5.6 1.6 6.6 0 11.9-5.4 11.9-11.9 0-3.2-1.3-6.2-3.9-8.4zM12 21.5c-1.7 0-3.3-.5-4.7-1.4L5 19.8l.9-2.1C5 16.9 4.5 14.9 4.5 12.8 4.5 7.1 8.9 2.6 14.6 2.6c3.9 0 7.3 2 9.3 5.3-1.2 2.7-3.8 4.9-6.9 5.6-.9.3-1.9.5-2.9.5z"/></svg>
+  </a>
+</body>
+</html>
